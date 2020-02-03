@@ -47,7 +47,7 @@ Also notice the `id` and `class` sections in both `div`s above. These are ways t
 
 This is a very surface-level explanation of HTML; the goal of this section is to learn how to read HTML, not what every single element does. For more, refer to the [Mozilla MDN guide](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML).
 
-## First Look at CSS
+### First Look: CSS
 
 CSS's syntax looks something like the below:
 
