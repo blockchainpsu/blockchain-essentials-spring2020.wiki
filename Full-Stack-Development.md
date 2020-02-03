@@ -10,7 +10,6 @@ As a precursor to writing blockchains, smart contracts, and decentralized apps, 
 
 We will cover the following:
 
-- [Introduction](#Introduction)
 - [Stacks](#Stacks)
   - [Information Flow](#Information-Flow)
 - [Environment Setup](#Environment-Setup)
