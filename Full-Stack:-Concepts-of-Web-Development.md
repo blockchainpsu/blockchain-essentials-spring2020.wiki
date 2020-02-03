@@ -1,5 +1,3 @@
-# Concepts of Web Development
-
 This page is meant to provide supplementary resources to students new to web development. If you have already have an understanding of HTML, CSS, and JavaScript, you may skip this section.
 
 ## How Websites Work
