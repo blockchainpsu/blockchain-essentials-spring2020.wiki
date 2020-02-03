@@ -1,5 +1,3 @@
-# Full-Stack Development
-
 You've probably heard of full-stack development before.
 
 Briefly, it's a ubiquitous term that encapsulates both backend and frontend development (server-side and client-side, respectively) into one neat developer.
