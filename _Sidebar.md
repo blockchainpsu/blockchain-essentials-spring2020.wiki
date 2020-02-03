@@ -1,9 +1,8 @@
 - [Home](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki)
 - [Full-Stack Development](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack-Development)
-  - Concepts of Web Development
-  - Creating a RESTful API
-  - React: States and Components
-  - Server Routing with Databases
-  - Requests
-- Blockchain
-- Smart Contracts
+  - [Concepts of Web Development](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Concepts-of-Web-Development)
+  - [React: States and Components]()
+  - [Server Routing with Databases]()
+  - [Addendum: RESTful APIs]()
+- [Blockchain]()
+- [Smart Contracts]()
