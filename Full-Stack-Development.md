@@ -1,3 +1,13 @@
+## Contents
+
+- [Introduction](#Introduction)
+- [Stacks](#Stacks)
+  - [Information Flow](#Information-Flow)
+- [Environment Setup](#Environment-Setup)
+- [Additional Information](#Additional-Information)
+
+## Introduction
+
 You've probably heard of full-stack development before.
 
 Briefly, it's a ubiquitous term that encapsulates both backend and frontend development (server-side and client-side, respectively) into one neat developer.
@@ -6,7 +16,7 @@ There are some arguments that go into the effectiveness of such a model, but tha
 
 As a precursor to writing blockchains, smart contracts, and decentralized apps, we need to go back to basics.
 
-## What is a Stack? 
+## Stacks 
 
 Stacks are essentially a group of sufficiently important frameworks used to create different applications. To go "full-stack" means to have the ability to work with all layers of frameworks within a stack&mdash;frontend to backend to database. 
 
