@@ -1,4 +1,16 @@
+## Introduction
+
 This page is meant to provide supplementary resources to students new to web development. If you have already have an understanding of HTML, CSS, and JavaScript, you may skip this section.
+
+We will cover the following:
+
+- [How Websites Work](#How-Websites-Work)
+  - [First Look: HTML](#First-Look-HTML)
+  - [First Look: CSS](#First-Look-HTML)
+- [JavaScript](#JavaScript)
+  - [Variables](#Variables)
+  - [Functions](#Functions)
+  - [Learn More](#Learn-More)
 
 ## How Websites Work
 
@@ -118,7 +130,7 @@ This is JavaScript's **arrow format**, which has been introduced following the p
 
 While multi-line functions must be bracketed and follow that specific format, we can see above that a single-line function can be reduced to ... a single line. This is similar to Python's lambda functionality, and we'll see this format appear a lot when we go into functional programming in JavaScript.
 
-### Learn More about JavaScript
+### Learn More
 
 JavaScript is an extremely versatile language, with lots of third-party library support. If you're looking for something that JavaScript can do, it's almost certain that JavaScript can, in fact, do it.
 
