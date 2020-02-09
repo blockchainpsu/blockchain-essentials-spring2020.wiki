@@ -1,6 +1,7 @@
 - [Home](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki)
 - [Full-Stack Development](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack-Development)
   - [Concepts of Web Development](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Concepts-of-Web-Development)
+  - [Setting up a Full-Stack Environment](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Setting-up-a-Full-Stack-Environment)
   - [User *React*ions](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-User-Reactions)
   - [Server Routing with Databases]()
   - [Addendum: RESTful APIs]()
