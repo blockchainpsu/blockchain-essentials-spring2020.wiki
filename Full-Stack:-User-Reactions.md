@@ -191,6 +191,217 @@ So that wraps up our analysis of JSX. Up next, we'll see a practical example of 
 
 Let's apply what we've learned to our `suggestion-app` tutorial in our application.
 
-### Goals of our Application
+Only continue after running `npm install` in the same directory.
 
-We're creating a 
+### Exploring the HTML and CSS elements
+
+Our `suggestion-app` directory is split into different directories: `public` and `src`. `public` stores the assets (branding, icons and such) and main HTML file used for React. You'll notice in `public/index.html`, there's a `<div id="root"></div>` element; this is where we'll push our React code.
+
+Next, we'll move to `src/index.js`. You'll notice some JSX code with different `className`s and such. That'll help create our visual element so that you don't have to struggle with it.
+
+### Imports
+
+At the top of the file, add the following lines of code:
+
+```javascript
+import React from 'react';
+import { BrowserRouter as Router, Route, Link } from 'react-router-dom' 
+import 'bulma/css/bulma.css';
+import ReactDOM from 'react-dom';
+```
+
+The first import obviously sets up React. The second line adds routing functionality for different pages; we'll set this up last. The third is a CSS library called Bulma; similar to Bootstrap, but a lot more simplified. The fourth is what we'll examine in the next section.
+
+### ReactDOM
+
+At the end of the line, you'll see this line of code:
+
+```javascript
+ReactDOM.render(<App />, document.getElementById('root'))
+```
+
+ReactDOM renders our main component, App, in `public/index.html` in the `root` div we examined before. That's it, easy game.
+
+### SuggestionForm Component
+
+We're going to dive into our subcomponents now, which we'll add into our App component later. We'll start with SuggestionForm. Go into `src/components/suggestionform.js` and we'll get started.
+
+#### Imports
+
+Once again, we'll import our necessary dependencies. 
+
+```javascript
+import React, { useState } from "react";
+```
+
+You'll notice our `useState` hook for creating states, which should suggestion something important.
+
+#### The SuggestionForm Component
+
+First, we'll declare our states. We need one state to store the subject value, and another for our body. We'll declare them like so:
+
+```javascript
+const SuggestionForm = () => {
+  const [ subject, setSubject ] = useState("")
+  const [ body, setBody ] = useState("")
+  // ..
+}
+```
+
+Next, let's adjust the web form components to handle our states.
+
+First, lets look at our web form. We have a couple containers that hold different parts of our form: a subject text field, a body text area, and our buttons. We need the subject and body fields to show the values of our states.
+
+So for the text field, we will adjust it like so:
+
+```javascript
+input className="input" type="text" placeholder="suggestion about..." value={subject} onChange={(e) => setSubject(e.target.value)}/>
+```
+
+The value of our text field will always display the value of our subject state, and when the value of the text field changes according to the user, we will call the function in onChange: `{(e) => setSubject(e.target.value)}`. This creates a function that sets the subject state to the value of the event *e*. 
+
+For the text area, we do the same thing, but with the body state:
+
+```javascript
+<textarea className="textarea" placeholder="my suggestion is ..." value={body} onChange={(e) => setBody(e.target.value)}></textarea>
+```
+
+After that's done, we move on to the button. Notice how the submit button's type is `submit`, which means that the `submit` command executes on click. 
+
+To add that functionality, go to the original `<form>` component and change it to `<form onSubmit={handleSubmit}>`. That'll execute the `handleSubmit` function when the button is clicked ... which means we need to define the `handleSubmit` function.
+
+Go a little above to `const handleSubmit = (e) => {...}` and change it to the following:
+
+```javascript
+const handleSubmit = (e) => {
+  e.preventDefault()
+  console.log(subject)
+  console.log(body)
+		
+  setSubject('')
+  setBody('')
+}
+```
+
+So, a quick explanation:
+
+- `e.preventDefault()` stops the web form from doing stupid default stuff.
+- We print the subject and body states to the console to verify that the submit functionality works.
+- Finally, we'll clear the subject and body states by calling their related setters.
+
+For our cancel button, we'll do something similar. We'll change it like so:
+
+```javascript
+<button className="button is-link is-light" onClick={handleCancel}>cancel</button>
+```
+
+And then we change our `handleCancel` function to clear our values like so:
+
+```javascript
+const handleCancel = () => {
+  e.preventDefault()
+		
+  setSubject('')
+  setBody('')
+}
+```
+
+After that, we have one final thing to change. To verify that our code works, we'll add a notification with conditional rendering to only display after the form is submitted. To do so, we'll need yet another state:
+
+```javascript
+const [ showNotif, setShowNotif ] = useState(false)  
+```
+
+And between our hero section and web form, we'll add the following component definition:
+
+```javascript
+<SuccessNotification show={showNotif} handleShow={() => setShowNotif(false)}/>
+```
+
+So you'll see that our SuccessNotification requires two props: our showNotif state, and a handler to input a function that'll help with our conditional rendering (all it does is set our state to false). 
+
+Next, we go to the SuccessNotification component and write it like so:
+
+```javascript
+const SuccessNotification = (props) => {
+  if (props.show) {
+    return (
+      <div className='notification is-success'>
+        <button className="delete" onClick={props.handleShow}></button>
+        Suggestion sent successfully!
+      </div>
+    )
+  } else {
+    return (<div></div>)
+  }
+}
+```
+
+Very simply, this component creates a notification div if showNotif is `true`, and shows an empty div if it isn't (which is to say, it shows nothing). If you click on the "delete" button, the notification disappears.
+
+Also, we want the notification to appear when we submit, so we modify our `handleSubmit` function like so:
+
+```javascript
+const handleSubmit = (e) => {
+  e.preventDefault()
+  console.log(subject)
+  console.log(body)
+		
+  setSubject('')
+  setBody('')
+  setShowNotif(true)
+}
+```
+
+And finally, our SuggestionForm is done.
+
+### List Component
+
+Okay, we now move to `src/components/list.js` and do ... *absolutely nothing.* We'll return when we work on the backend and database.
+
+### Back to the App
+
+Let's import our components into our main `src/index.js` App component.
+
+At the top of our page, after the other imports, we'll import our other components.
+
+#### More Imports
+
+```javascript
+import List from './components/list'
+import SuggestionForm from './components/suggestionform'
+```
+
+#### Routing
+
+Okay, with those out of the way, we modify our actual App. See the `<Router>` tags? Those help create routing for our pages to be directed to different URLs ('/' and '/create'). However, we need to create links to those parts. 
+
+In our navbar, we will add Links to redirect to our components.
+
+```html
+<div className='navbar-start'>
+  <Link to='/' className='navbar-item'>
+    Home
+  </Link>
+  <Link to='/create' className='navbar-item'>
+    Create a Suggestion
+  </Link>
+</div>
+```
+
+Then, in-between our navbar and footer, add the following Routes that work with our Links:
+
+```html
+<Route path='/' exact component={List} />
+<Route path='/create' component={SuggestionForm} />
+```
+
+Finally&mdash;minor change&mdash;enter your name into the footer. It's your work now.
+
+#### Conclusion
+
+We're done.
+
+### Running our App
+
+Okay, we run our React app by using the command `npm start` and you should be able to see the app work. 
