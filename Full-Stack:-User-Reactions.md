@@ -405,3 +405,5 @@ We're done.
 ### Running our App
 
 Okay, we run our React app by using the command `npm start` and you should be able to see the app work. 
+
+![example](https://github.com/blockchainpsu/blockchain-essentials-spring2020/blob/master/docs/fullstack/example.png)
