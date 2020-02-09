@@ -12,7 +12,7 @@ We will cover the following:
   - [State](#State)
     - [Rules of State](#Rules-of-State)
   - [Writing in JSX](#Writing-in-JSX)
-- [Adding React to a RESTful API](#Adding-React-to-a-RESTful-API) 
+- [Adding React to a Simple Application](#Adding-React-to-a-Simple-Application) 
 
 ## What is React?
 
@@ -187,4 +187,10 @@ Also note that when repetitive processes are used (`map`, `<li>`, `<tr>`, etc), 
 
 So that wraps up our analysis of JSX. Up next, we'll see a practical example of creating a simple application with React.
 
-## Adding React to a RESTful API
+## Adding React to a Simple Application
+
+Let's apply what we've learned to our `suggestion-app` tutorial in our application.
+
+### Goals of our Application
+
+We're creating a 
