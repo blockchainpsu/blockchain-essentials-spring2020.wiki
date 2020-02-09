@@ -34,7 +34,21 @@ With npm installed, we'll download key dependencies for our stack.
 
 > Note: These steps are useful for creating a new project, but for our tutorial's purposes, we'll be following the below steps.
 
-## Setting up the Environment from Git
+## Setting up the Environment for `suggestion-app`
+
+We're going to apply these ideas to our workshop's tutorial application.
+
+### Goals of our Application
+
+We're going to be creating a full-stack application that helps create a list of suggestions for our workshop.
+
+On one page, we want to create an anonymous suggestion. We'll create a web form that submits a subject tag, and a suggestion body, to our database. They'll be stored as JSON files: a popular format similar to JavaScript Objects (JSON stands for JavaScript Object Notation) and Python dictionaries.
+
+On another page (our home page), we want to list submitted suggestions as a table. Simple.
+
+We'll have a navigation bar at the top to switch from page to page, for ease-of-use.
+
+### Installation from Git
 
 Before we begin, ensure that you've followed all the manual installation steps.
 
