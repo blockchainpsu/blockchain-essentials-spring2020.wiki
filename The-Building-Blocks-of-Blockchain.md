@@ -6,9 +6,10 @@ We'll be looking at what makes blockchain blockchain: the security, versatility,
 
 In this page, we'll start by looking at what blockchain *means*: its purpose and its applications.
 
-- [Purpose]
-  - [Venmo Example]
-- [Applications]
+- [Purpose](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/The-Building-Blocks-of-Blockchain#Purpose)
+  - [Venmo Example](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/The-Building-Blocks-of-Blockchain#Venmo-Example)
+- [Architecture](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/The-Building-Blocks-of-Blockchain#Architecture)
+- [Applications](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/The-Building-Blocks-of-Blockchain#Applications)
 
 ## Purpose
 
@@ -25,6 +26,14 @@ Simple. Venmo answers all of those questions for you. They exist to legitimize t
 But a third party verifying everything isn't always the cleanest solution. It introduces an unnecessary accessory to the transaction at hand, which should only require a sender and receiver. If I hand somebody a twenty dollar bill, I don't need somebody to tell the receiver that I gave them twenty dollars; they should be able to see it for themselves.
 
 In its essence, blockchain is the structure that solves this problem. **It replaces a need for *trust in third parties* with *computational work*.** 
+
+## Architecture
+
+Recall that blockchain is decentralized as a **distributed ledger**, so that two people who want to send/receive money do so without any impact from the other nodes that are part of the blockchain. 
+
+There is no central authority: no Federal Reserve to manage what's going on with the transactions, no third party verifying that everything works as it should. Proof-of-work handles that step. 
+
+If you know anything about financial markets, a blockchain's architecture is similar to how over-the-counter (OTC) markets operated before the 2008 financial crisis, where forward contracts were set up easily without much involvement from central counterparties.
 
 ## Applications
 
