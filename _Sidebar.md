@@ -4,7 +4,7 @@
   - [The Environment](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Setting-up-a-Full-Stack-Environment)
   - [User *React*ions](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-User-Reactions)
   - [Server Monkeys](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Server,-I'll-Have-Some-Data,-Please)
-  - [RESTful Requests](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-RESTful-GET-and-POST)
+  - [REST Requests](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-RESTful-GET-and-POST)
 - [Blockchain](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/The-Building-Blocks-of-Blockchain)
   - [Abbreviated Bitcoin Whitepaper](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Abbreviated-Bitcoin-Whitepaper)
 - [Smart Contracts]()
