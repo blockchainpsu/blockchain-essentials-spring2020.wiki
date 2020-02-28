@@ -6,5 +6,5 @@
   - [Server Monkeys](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Server,-I'll-Have-Some-Data,-Please)
   - [REST Requests](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-RESTful-GET-and-POST)
 - [Blockchain](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/The-Building-Blocks-of-Blockchain)
-  - [Appendix](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Abbreviated-Bitcoin-Whitepaper)
+  - [Appendix](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Appendix)
 - [Smart Contracts]()
