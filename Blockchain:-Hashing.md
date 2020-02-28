@@ -6,9 +6,9 @@ That's where **hashing** comes in: it converts our data in a one-way fashion so 
 
 Let me emphasize its *one-way* nature: this is not encryption. When I encrypt something, it comes with the expectation that it will be decrypted. Hashing has no such aspirations&mdash;it just wants to make something unreadable.
 
-- [Basics of Hashing]
-  - [Relevant Hash Functions]
-- [Properties of Hash Functions]
+- [Basics of Hashing](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Hashing#Basics-of-Hashing)
+  - [Relevant Hash Functions](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Hashing#Relevant-Hash-Functions)
+- [Properties of Hash Functions](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Hashing#Properties-of-Hash-Functions)
 
 ## Basics of Hashing
 
@@ -22,7 +22,8 @@ const sjcl = require('sjcl')  // Stanford JavaScript Crypto Library
 data = "hello world"
 bytes = sjcl.hash.sha256.hash(data)
 hash = sjcl.codec.hex.fromBits(bytes)
-// bytes = [ -1186125895, 1823654392, -1523690793, -629298182, -997920797, 2052292846, -1870071892, -487600663 ]
+// bytes = [ -1186125895, 1823654392, -1523690793, -629298182, 
+             -997920797, 2052292846, -1870071892, -487600663 ]
 // hash = b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ``` 
 It's a little messy, but my hash function here is the very popular SHA-256, which stands for Secure Hashing Algorithm, and returns a 256-bit value (64 characters, 32 bytes). I take in data and spit out a hexadecimal string, if I so choose, or just the byte array. 
