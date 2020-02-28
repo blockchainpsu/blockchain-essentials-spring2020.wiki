@@ -4,8 +4,34 @@ Behind each block is a group of transactions. A **transaction** in cryptocurrenc
 
 However, transactions are more complex than that. How do we know that a transaction meant to be added to the chain is legitimate? It'll require a little bit of finagling with signatures and hashes, to verify that everything's in order.
 
-- [Transaction Structure]()
+- [Transaction Structure](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Transactions#Transaction-Structure)
 - [Digital Signatures]()
   - [RSA]()
   - [ECDSA]()
 - [The Merkle Tree]()
+
+## Transaction Structure
+
+## Digital Signatures
+
+### RSA Encryption
+
+The Rivest-Shamir-Adleman (RSA) algorithm is a simple, popular encryption method, and not at all relevant to blockchain. However, I'll briefly mention it as key pair generation tool.
+
+In RSA, key pairs are created by taking two large random primes, multiplying them together, throwing them into a mathematical function called a *totient*, doing some more math shenanigans and then arriving at your key pair. The public key is the product of the random primes and an arbitrary exponent *e*. The private key involves the exponent *e* and the totient of the product of the primes. If you want a better explanation of RSA key generation, look at its Wikipedia entry.
+
+What I'm trying to get at is that key pair generation has to be extremely careful. Breaking RSA encryption involves finding the two original primes from their product, which is extremely difficult to do. So, for blockchain, we need a way to generate key pairs and make it hard to find them in the first place.
+
+### ECDSA
+
+## The Merkle Tree
+
+When we represent transactions in the blocks of a blockchain, we use a Merkle Tree to help represent the transactions in a storage-friendly manner. 
+
+A **Merkle Tree** is a binary heap of hashes, where each parent node is the hash of its children concatenated together, and each leaf is a transaction ID. In Bitcoin, as we move towards the root of the binary heap, we hash the concatenated children *twice* with SHA-256. 
+
+**TODO: Add Merkle Tree graphic**
+
+The root (referred to as the **Merkle Root**), then, is a representation of each transaction stored in a block. If the transactions somehow change or are different, we'll know because the Merkle Root will be different from what it was before.
+
+### Finding Transactions in the Tree 
