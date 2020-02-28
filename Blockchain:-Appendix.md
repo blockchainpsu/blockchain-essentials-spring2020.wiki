@@ -2,11 +2,11 @@
 
 After all that, here are some other things that might be helpful to go over.
 
-- [Whitepaper]()
-  - [Abbreviated Whitepaper]
-- [Other Resources]
-  - [Education]
-  - [xkcd]
+- [Whitepaper](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Appendix#Whitepaper)
+  - [Abbreviated Whitepaper](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Appendix#Abbreviated-Whitepaper)
+- [Other Resources](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Appendix#Other-Resources)
+  - [Education](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Appendix#Education)
+  - [xkcd](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Appendix#xkcd)
 
 ## Whitepaper
 
