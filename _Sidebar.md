@@ -1,5 +1,5 @@
 - [Home](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki)
-- [Full-Stack Development](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack-Development)
+- [Full-Stack](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack-Development)
   - [Concepts](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Concepts-of-Web-Development)
   - [The Environment](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-Setting-up-a-Full-Stack-Environment)
   - [User *React*ions](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack:-User-Reactions)
