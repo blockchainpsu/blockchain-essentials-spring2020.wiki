@@ -28,9 +28,9 @@ What I'm trying to get at is that key pair generation has to be extremely carefu
 
 When we represent transactions in the blocks of a blockchain, we use a Merkle Tree to help represent the transactions in a storage-friendly manner. 
 
-A **Merkle Tree** is a binary heap of hashes, where each parent node is the hash of its children concatenated together, and each leaf is a transaction ID. In Bitcoin, as we move towards the root of the binary heap, we hash the concatenated children *twice* with SHA-256. 
+A **Merkle Tree** is a complete binary tree of hashes, where each parent node is the hash of its children concatenated together, and each leaf is a transaction ID. In Bitcoin, as we move towards the root of the binary tree, we hash the concatenated children *twice* with SHA-256. 
 
-**TODO: Add Merkle Tree graphic**
+![Merkle Tree Figure](https://github.com/blockchainpsu/blockchain-essentials-spring2020/blob/master/docs/blockchain/Merkle%20Tree%20Figure.png)
 
 The root (referred to as the **Merkle Root**), then, is a representation of each transaction stored in a block. If the transactions somehow change or are different, we'll know because the Merkle Root will be different from what it was before.
 
