@@ -12,9 +12,23 @@ However, transactions are more complex than that. How do we know that a transact
 
 ## Transaction Structure
 
+Transactions are mainly made of an input plus the ID of the transaction, and then has an associated output with the transaction value. 
+
+**The input is created with the sender's public address and amount sent, and the output is created with the receiver's public address.** Of course, there's a lot of math involved to make sure that the wrong people don't get the transaction.
+
+A key part of protecting the transaction for the intended recipient is through a **digital signature**, which is used to prove ownership of a transaction's value once sent. Let's take a look at those now.
+
 ## Digital Signatures
 
-### RSA Encryption
+Each member node on a blockchain is assigned a public and private key. Public keys are used to create public addresses, and are ... *public*. Private keys are ... *private*.
+
+We sign transactions using the recipient's private key to indicate that the recipient is the intended recipient. That is, the sender of the transaction meant to send the transaction to a certain person, and that person will verify they're the right person by signing.
+
+### Key Generation
+
+A key part of this is actually generating the keys themselves. Let's look at one common example to display its intricacy with RSA, and then look at how Bitcoin does it with ECDSA.
+
+#### RSA Encryption
 
 The Rivest-Shamir-Adleman (RSA) algorithm is a simple, popular encryption method, and not at all relevant to blockchain. However, I'll briefly mention it as key pair generation tool.
 
@@ -22,7 +36,7 @@ In RSA, key pairs are created by taking two large random primes, multiplying the
 
 What I'm trying to get at is that key pair generation has to be extremely careful. Breaking RSA encryption involves finding the two original primes from their product, which is extremely difficult to do. So, for blockchain, we need a way to generate key pairs and make it hard to find them in the first place.
 
-### ECDSA
+#### ECDSA
 
 ## The Merkle Tree
 
