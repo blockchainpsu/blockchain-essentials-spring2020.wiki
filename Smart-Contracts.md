@@ -3,6 +3,7 @@ Smart contracts, as the name suggests, are just a smarter version of normal cont
 
 * [Comparison](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Smart-Contracts#Comparison)
 * [History](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Smart-Contracts#History)
+* [Crypto-Use](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Smart-Contracts#Cypto-Use)
 
 
 # Comparison
@@ -18,7 +19,7 @@ Nick Szabo first conceived the idea in 1993. He explained it as a sort of digita
 
 The vending machine (the blockchain) holds items waiting for a user to enter data to retrieve an item. User inputs data, user receives an item.
 
-# Crypto Use
+# Crypto-Use
 Bitcoin, the most famous cryptocurrency does not have complex support for smart contracts. They allow for simple smart contracts but they are rather cumbersome to write.
 
 Ethereum allows for more complex and feasible smart contracts. 
