@@ -9,4 +9,4 @@
   - [Hashing]()
   - [Transactions](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Transactions)
   - [Appendix](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Blockchain:-Appendix)
-- [Smart Contracts]()
+- [Smart Contracts](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Smart-Contracts)
