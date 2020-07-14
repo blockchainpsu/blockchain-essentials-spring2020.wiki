@@ -1,12 +1,8 @@
 # Introduction
 Smart contracts, as the name suggests, are just a smarter version of normal contracts. You probably know what a contract is, but for the ease of 
-
 explanation I will outline the key components of a contract. Contracts consist of the parties involved, the agreement (outcome), and the condition 
-
 needed to execute the agreement. Contracts are relatively slow and expensive to draft up and execute. You must write up the contract in its entirety 
-
 and print it on paper for the parties to sign. Smart contracts streamline all the shortcomings of regular contracts. They also digitize contracts 
-
 because of the ever-present transition to life online. 
 
 * [Comparison](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Smart-Contracts#Comparison)
