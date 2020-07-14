@@ -24,4 +24,4 @@ Bitcoin, the most famous cryptocurrency does not have complex support for smart 
 
 Ethereum allows for more complex and feasible smart contracts. 
 
-With cryptocurrencies becoming more popular, smart contracts will continue to be implemented more.
+With cryptocurrencies becoming more popular, smart contracts will continue to be implemented more and more into everyday life.
