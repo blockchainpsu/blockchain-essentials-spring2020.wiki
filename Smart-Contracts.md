@@ -11,11 +11,11 @@ As contracts are found on paper, smart contracts are found on the blockchain. A 
 
 Just how blockchain transactions are housed and monitored within the blockchain, smart contracts are housed and monitored within the blockchain too. Smart contracts have the same details found in a regular contract: the parties involved, the transaction, and the execution condition. A smart contract can exist on the blockchain without being executed. It can sit dormant waiting to receive the execution condition(s). Depending on what the smart contract is for, the execution condition(s) can be different conditions and combination of conditions: a signature, a certain day of the week, a confirmation code, etc.
 
-Smart contracts can be thought of as a “delayed” blockchain transaction. It can be put on the blockchain on day one, but not be executed until it receives the execution conditions, maybe a week later, maybe months, maybe years, just until it receives the executions commands.
+Smart contracts can be thought of as a “delayed” blockchain transaction. It can be put on the blockchain on day one, but not be executed until it receives the execution conditions, maybe a week later, maybe months, maybe years, just until it receives the executions commands. But once as the condition is received, everything happens automatically. The contract decides, using the logic coded into it, which party gets what. There is no gray area, it is all hard code, that decides the outcome.
 
 
 # History
-Nick Szabo first conceived the idea in 1993. He explained it as a sort of digital vending machine.
+Nick Szabo first conceived the idea in the mid 1990s. He explained it as a sort of digital vending machine.
 
 The vending machine (the blockchain) holds items waiting for a user to enter data to retrieve an item. User inputs data, user receives an item.
 
@@ -23,3 +23,5 @@ The vending machine (the blockchain) holds items waiting for a user to enter dat
 Bitcoin, the most famous cryptocurrency does not have complex support for smart contracts. They allow for simple smart contracts but they are rather cumbersome to write.
 
 Ethereum allows for more complex and feasible smart contracts. 
+
+With cryptocurrencies becoming more popular, smart contracts will continue to be implemented more.
